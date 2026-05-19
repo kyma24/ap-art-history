@@ -6,7 +6,7 @@ import SetCover from "./components/SetCover";
 export default function Home() {
   
   return (
-    <main className="flex flex-col gap-8 w-full items-center justify-center py-24 px-16">
+    <main className="flex flex-col gap-8 w-full items-center justify-center py-24 px-16 max-sm:py-12 max-sm:px-8">
       <div className="flex flex-col text-center items-center gap-3">
         <div className="w-fit bg-purple-500 px-2 py-1 rounded-full">
           <p className="font-medium">AP Art History</p>
