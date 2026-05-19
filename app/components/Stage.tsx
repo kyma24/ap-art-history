@@ -24,9 +24,9 @@ export default function Stage({inds}: {inds: number[]}) {
     }
 
     return (
-        <div className="flex w-full min-w-lg max-w-3xl flex-col gap-8 items-center justify-center">
-            <div className="flex w-full flex-col gap-2 items-center justify-center text-center">
-                <p className="text-2xl font-display">Identify the work this image <br className="sm:hidden" />is attributed to.</p>
+        <div className="flex w-full min-w-lg max-w-3xl flex-col gap-8 max-sm:gap-6 items-center justify-center">
+            <div className="flex w-full flex-col gap-2 max-sm:gap-1 items-center justify-center text-center">
+                <p className="text-2xl font-display">Identify the work  <br className="sm:hidden" /> shown in this image.</p>
                 <p>{"title + artist + location + period + medium + function"}</p> 
             </div>
             <Card id={currentId} isShown={isShown} onShow={onShow} />

@@ -13,8 +13,8 @@ export default function Page() {
     const currentSet=sets[params.slug as keyof typeof sets];
 
     return (
-        <main className="flex flex-col gap-16 w-full items-center justify-center px-16">
-            <div className="grid grid-cols-3 w-full max-w-3xl h-15 items-center p-8">
+        <main className="flex flex-col gap-16 max-sm:gap-8 w-full items-center justify-center px-16 max-sm:px-8">
+            <div className="grid grid-cols-3 w-full max-w-3xl h-15 items-center p-8 max-sm:p-4">
                 <Button 
                     onClick={() => router.back()}
                     styles="text-left">
